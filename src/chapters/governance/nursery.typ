@@ -21,6 +21,7 @@ The following projects are partially or wholly maintained by the nursery team.
   columns: 2,
   table.header[Project][Original Maintainer(s)],
   table.hline(),
+  repo.typst-algorithmic,     [#member.quachpas & #member.lf],
   repo.valkyrie,              member.jamesrswift,
   repo.wasm-minimal-protocol, member.astrale-sharp,
 )
